@@ -1,6 +1,5 @@
 <!-- see tyyym.info !-->
-
-## tyyym
+## tyyym  
 
 other sounds. sound design, composition, programming, audio restoration, editing, mixing. for artists and others.
 
